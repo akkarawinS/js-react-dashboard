@@ -2,9 +2,9 @@ import { BarChart3, LayoutDashboard, MicVocal, ShoppingBag, Users } from "lucide
 
 export const menuItem = [
     {
-        id: "ovewview",
+        id: "overview",
         icon: LayoutDashboard,
-        label: "Ovewview",
+        label: "Overview",
         active: true,
         badge: "New",
     },
@@ -49,6 +49,7 @@ export const menuItem = [
             { id: "orders", label: "Orders" },
             { id: "customers", label: "Customers" },
         ],
+        badge:4,
     },
 
 ]
